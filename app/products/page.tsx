@@ -22,7 +22,7 @@ const products = [
     id: 2,
     name: 'ECO Gebutas Solar',
     description: 'Genteng ramah lingkungan dengan panel surya terintegrasi',
-    price: 20500,
+    price: 45000,
     image: '/img/gebutas-solar.jpg'
   },
   // Add more products as needed

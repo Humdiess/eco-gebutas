@@ -126,7 +126,7 @@ export default function LandingPage() {
             <HeroVideoDialog
               className="dark:hidden block rounded-xl w-full h-full"
               animationStyle="from-center"
-              videoSrc="video/ecogebutas-video.mp4"
+              videoSrc="video/Vidio_Eco_Gebutas.mp4"
               thumbnailSrc="img/ecogebutas-thumbnail.png"
               thumbnailAlt="Cara kerja panel surya"
             />
